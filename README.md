@@ -9,7 +9,6 @@ My interests span data management, reporting, process automation and Android app
 ---
 
 ## 🧭 About Me
-
 - 📊 Interested in data management, analytics and reporting.
 - ⚙️ Building practical automation solutions using Excel VBA.
 - 🏢 Exploring Microsoft 365 and SharePoint workflows.
@@ -18,7 +17,6 @@ My interests span data management, reporting, process automation and Android app
 - 🌱 Continuously learning software engineering and application development.
 
 ## 🛠️ Technology & Focus Areas
-
 <p>
   <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
   <img src="https://img.shields.io/badge/VBA-867DB1?style=for-the-badge&logo=microsoft&logoColor=white" />
@@ -42,19 +40,18 @@ My interests span data management, reporting, process automation and Android app
 ### 🛡️ Nothing Guard
 **Intelligent Anti-Theft & Device Protection**
 
-Nothing Guard is an Android device-protection application in active development. It is being designed around user-controlled protection features, clear security status and practical responses to suspicious device handling.
+An independently developed Android device-protection application. Version 3.4.42 is available as a Community Testing pre-release.
 
 <p>
-  <img src="https://img.shields.io/badge/Development-Active-brightgreen?style=flat-square" />
+  <img src="https://img.shields.io/badge/Release-Community%20Testing-orange?style=flat-square" />
   <img src="https://img.shields.io/badge/Android-Application-3DDC84?style=flat-square&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Version-3.4.41-202020?style=flat-square" />
-  <img src="https://img.shields.io/badge/Version_Code-82-555555?style=flat-square" />
+  <img src="https://img.shields.io/badge/Version-3.4.42-202020?style=flat-square" />
+  <img src="https://img.shields.io/badge/Version_Code-83-555555?style=flat-square" />
 </p>
 
 **Project highlights**
-
 - **Protection dashboard:** A central view of device-protection status and controls.
-- **SIM tamper awareness:** Settings for protection associated with SIM changes.
+- **SIM tamper awareness:** Protection settings associated with SIM changes.
 - **Pocket Snatch protection:** Configurable movement-awareness controls.
 - **Charging Guard:** Protection settings associated with charging disconnection.
 - **Intruder Selfie:** User-configurable intruder-capture settings.
@@ -70,19 +67,19 @@ Nothing Guard is an Android device-protection application in active development.
 </p>
 
 <p align="center">
-  <a href="https://github.com/ajkumarnath/Nothing-Guard"><strong>Explore the Nothing Guard Showcase →</strong></a>
+  <a href="https://github.com/ajkumarnath/Nothing-Guard/releases/tag/v3.4.42"><strong>View Community Testing Release →</strong></a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/ajkumarnath/Nothing-Guard/releases/download/v3.4.42/NothingGuard-v3.4.42-Community-PreRelease.apk"><strong>Download APK</strong></a>
   &nbsp; | &nbsp;
   <a href="https://github.com/ajkumarnath/Nothing-Guard/blob/main/DISCLAIMER.md">Read the Disclaimer</a>
 </p>
 
-<sub>Development build information is not a public production release. The application source code, credentials and sensitive implementation details remain private.</sub>
+<sub>Version 3.4.42 is a Community Testing pre-release, not a production release. Application source code, project archives, signing materials, credentials and security-sensitive implementation details remain private.</sub>
 
 ## 📊 Business Automation
-
 Practical automation concepts focused on reducing repetitive work, improving reporting workflows and streamlining business processes.
 
 ## 📚 Current Learning Journey
-
 - Git and GitHub
 - Android application architecture
 - Secure application development
@@ -90,20 +87,13 @@ Practical automation concepts focused on reducing repetitive work, improving rep
 - AI-assisted development
 
 ## 📈 GitHub Activity
-
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ajkumarnath&show_icons=true&theme=transparent&hide_border=true)
 
 ## 🤝 Let's Connect
-
 <p>
-  <a href="https://github.com/ajkumarnath">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/ajitamitnath/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  <a href="https://github.com/ajkumarnath"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/ajitamitnath/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 ---
-
 Building practical solutions. Learning continuously. Developing with purpose.
