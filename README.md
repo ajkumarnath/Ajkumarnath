@@ -31,23 +31,51 @@ My interests span data management, reporting, process automation and Android app
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Project Portfolio
+
+<p align="center">
+  <a href="https://github.com/ajkumarnath/Nothing-Guard">
+    <img src="https://raw.githubusercontent.com/ajkumarnath/Nothing-Guard/main/assets/branding/nothing-guard-banner.png" alt="Nothing Guard | Intelligent Anti-Theft & Device Protection" width="100%">
+  </a>
+</p>
 
 ### 🛡️ Nothing Guard
 **Intelligent Anti-Theft & Device Protection**
 
-An Android device-protection application focused on anti-theft capabilities, user-controlled security and device protection.
+Nothing Guard is an Android device-protection application in active development. It is being designed around user-controlled protection features, clear security status and practical responses to suspicious device handling.
 
-- **Development:** Active
-- **Current documented version:** 3.4.41
-- **Version code:** 82
-- **Platform:** Android
-- **Source code:** Private
-- **Public showcase:** Available
+<p>
+  <img src="https://img.shields.io/badge/Development-Active-brightgreen?style=flat-square" />
+  <img src="https://img.shields.io/badge/Android-Application-3DDC84?style=flat-square&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/Version-3.4.41-202020?style=flat-square" />
+  <img src="https://img.shields.io/badge/Version_Code-82-555555?style=flat-square" />
+</p>
 
-[Explore Nothing Guard on GitHub](https://github.com/ajkumarnath/Nothing-Guard)
+**Project highlights**
 
-Security-sensitive implementation details and credentials remain private.
+- **Protection dashboard:** A central view of device-protection status and controls.
+- **SIM tamper awareness:** Settings for protection associated with SIM changes.
+- **Pocket Snatch protection:** Configurable movement-awareness controls.
+- **Charging Guard:** Protection settings associated with charging disconnection.
+- **Intruder Selfie:** User-configurable intruder-capture settings.
+- **Safe Zone:** Location-aware protection preferences.
+- **Remote SMS Control:** Trusted-number control using ordinary SMS. RCS and internet-based messaging are not supported by the currently documented implementation.
+
+**Selected application screens**
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ajkumarnath/Nothing-Guard/main/screenshots/01-home-dashboard.png" alt="Nothing Guard home dashboard" width="31%">
+  <img src="https://raw.githubusercontent.com/ajkumarnath/Nothing-Guard/main/screenshots/03-pocket-snatch-settings.png" alt="Nothing Guard Pocket Snatch settings" width="31%">
+  <img src="https://raw.githubusercontent.com/ajkumarnath/Nothing-Guard/main/screenshots/08-safe-zone-preferences.png" alt="Nothing Guard Safe Zone preferences" width="31%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/ajkumarnath/Nothing-Guard"><strong>Explore the Nothing Guard Showcase →</strong></a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/ajkumarnath/Nothing-Guard/blob/main/DISCLAIMER.md">Read the Disclaimer</a>
+</p>
+
+<sub>Development build information is not a public production release. The application source code, credentials and sensitive implementation details remain private.</sub>
 
 ## 📊 Business Automation
 
