@@ -1,54 +1,71 @@
-Hi, I'm Ajit Nath 👋
+👋 Hi, I'm Ajit Nath
 
-Data Management · Analytics · Automation · Application Development
+DATA MANAGEMENT | ANALYTICS | AUTOMATION | APPLICATION DEVELOPMENT
 
-I work at the intersection of data, business processes and technology. My interests include turning repetitive tasks into practical automations, making information easier to use, and building useful application solutions.
+I enjoy connecting business needs with technology to build practical solutions, simplify workflows and make information more useful.
 
-I enjoy combining analytical thinking, business understanding and hands-on technology to solve real-world problems.
+My interests span data management, reporting, process automation and Android application development.
 
 ---
 
-🚀 What I'm Working On
+🧭 About Me
 
-- Building practical Excel VBA automations for reporting and document workflows.
-- Exploring Microsoft 365 and SharePoint-based process improvements.
-- Developing an Android application project.
-- Strengthening my skills in Git, GitHub, application architecture and secure development.
-- Exploring AI-assisted development and productivity workflows.
+- 📊 Interested in data management, analytics and reporting.
+- ⚙️ Building practical automation solutions using Excel VBA.
+- 🏢 Exploring Microsoft 365 and SharePoint workflows.
+- 📱 Developing Android application solutions.
+- 🤖 Exploring AI-assisted development and productivity.
+- 🌱 Continuously learning software engineering and application development.
 
-🧰 Focus Areas
+🛠️ Technology & Focus Areas
 
-Area| Tools and Topics
-Data & Reporting| Data management, Microsoft Excel, reporting
-Automation| Excel VBA, Microsoft 365, SharePoint
-Application Development| Android, application architecture
-Developer Workflow| Git, GitHub, debugging, documentation
-Emerging Technology| Generative AI, AI-assisted development
+<p>
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/VBA-867DB1?style=for-the-badge&logo=microsoft&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white" />
+  <img src="https://img.shields.io/badge/SharePoint-0078D4?style=for-the-badge&logo=microsoftsharepoint&logoColor=white" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>🚀 Featured Work
 
-🌟 Featured Project
+🛡️ Nothing Guard
 
-Nothing Guard
+An Android device-protection application focused on anti-theft capabilities and device security.
 
-An Android device-protection application focused on practical anti-theft and device-security capabilities.
+- Project status: In development
+- Source code: Private
+- Public showcase: Coming soon
 
-Project status: In development
-Source code: Private
+Security-sensitive implementation details and credentials remain private.
 
-This public profile describes the project at a high level. Source code, security-sensitive implementation details, credentials and signing material are not published here.
+📊 Business Automation
 
-📚 Current Learning
+Practical automation concepts focused on reducing repetitive work, improving reporting workflows and streamlining business processes.
 
-- Git and GitHub workflows
+📚 Current Learning Journey
+
+- Git and GitHub
 - Android application architecture
 - Secure application development
 - Software engineering practices
-- Workflow and business-process automation
+- AI-assisted development
 
-🤝 Connect
+📈 GitHub Activity
 
-- GitHub: "@ajkumarnath" (https://github.com/ajkumarnath)
-- LinkedIn: "Ajit Amit Nath" (https://www.linkedin.com/in/ajitamitnath/)
+"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=ajkumarnath&show_icons=true&theme=transparent&hide_border=true)
 
----
+"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=ajkumarnath&layout=compact&theme=transparent&hide_border=true)
+
+🤝 Let's Connect
+
+<p>
+  <a href="https://github.com/ajkumarnath">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/ajitamitnath/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>---
 
 Building practical solutions. Learning continuously. Developing with purpose.
