@@ -2,6 +2,11 @@
 
 DATA MANAGEMENT | ANALYTICS | AUTOMATION | APPLICATION DEVELOPMENT
 
+<p align="center">
+  <a href="https://ajkumarnath.github.io/"><img src="https://img.shields.io/badge/Explore%20My-Portfolio-202020?style=for-the-badge&logo=githubpages&logoColor=white" alt="Explore my portfolio"></a>
+  <a href="https://github.com/ajkumarnath/Nothing-Guard/releases/download/v3.4.42/NothingGuard-v3.4.42-Community-PreRelease.apk"><img src="https://img.shields.io/badge/Download-Nothing%20Guard%203.4.42-00A86B?style=for-the-badge&logo=android&logoColor=white" alt="Download Nothing Guard"></a>
+</p>
+
 I connect business needs with technology to build practical solutions, simplify workflows and make information more useful.
 
 My interests span data management, reporting, process automation and Android application development.
@@ -49,6 +54,11 @@ An independently developed Android device-protection application. Version 3.4.42
   <img src="https://img.shields.io/badge/Version_Code-83-555555?style=flat-square" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/ajkumarnath/Nothing-Guard/releases/download/v3.4.42/NothingGuard-v3.4.42-Community-PreRelease.apk"><img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20APK-Community%20Testing-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="Download Nothing Guard APK"></a>
+  <a href="https://github.com/ajkumarnath/Nothing-Guard/releases/tag/v3.4.42"><img src="https://img.shields.io/badge/VIEW-Release%20Notes-30363D?style=for-the-badge&logo=github&logoColor=white" alt="View release notes"></a>
+</p>
+
 **Project highlights**
 - **Protection dashboard:** A central view of device-protection status and controls.
 - **SIM tamper awareness:** Protection settings associated with SIM changes.
@@ -91,6 +101,7 @@ Practical automation concepts focused on reducing repetitive work, improving rep
 
 ## 🤝 Let's Connect
 <p>
+  <a href="https://ajkumarnath.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-202020?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
   <a href="https://github.com/ajkumarnath"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/ajitamitnath/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
