@@ -45,10 +45,14 @@ My interests span data management, reporting, process automation and Android app
   </a>
 </p>
 
+<p align="center">
+
 ### 🛡️ Nothing Guard
 **Intelligent Anti-Theft & Device Protection**
 
 An independently developed Android device-protection application. Version 3.4.42 is available as a Community Testing pre-release.
+
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Release-Community%20Testing-orange?style=flat-square" />
