@@ -65,8 +65,6 @@ Practical automation concepts focused on reducing repetitive work, improving rep
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ajkumarnath&show_icons=true&theme=transparent&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ajkumarnath&layout=compact&theme=transparent&hide_border=true)
-
 ## 🤝 Let's Connect
 
 <p>
