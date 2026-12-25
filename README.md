@@ -50,7 +50,7 @@ My interests span data management, reporting, process automation and Android app
 
 An independently developed Android device-protection application. Version 3.4.42 is available as a Community Testing pre-release.
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Release-Community%20Testing-orange?style=flat-square" />
   <img src="https://img.shields.io/badge/Android-Application-3DDC84?style=flat-square&logo=android&logoColor=white" />
   <img src="https://img.shields.io/badge/Version-3.4.42-202020?style=flat-square" />
