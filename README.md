@@ -6,14 +6,27 @@
 
 DATA MANAGEMENT | ANALYTICS | AUTOMATION | APPLICATION DEVELOPMENT
 
-
-  <a href="https://ajkumarnath.github.io/"><img src="https://img.shields.io/badge/Explore%20My-Portfolio-202020?style=for-the-badge&logo=githubpages&logoColor=white" alt="Explore my portfolio"></a>
-  <a href="https://github.com/ajkumarnath/Nothing-Guard/releases/download/v3.4.42/NothingGuard-v3.4.42-Community-PreRelease.apk"><img src="https://img.shields.io/badge/Download-Nothing%20Guard%203.4.42-00A86B?style=for-the-badge&logo=android&logoColor=white" alt="Download Nothing Guard"></a>
+<a href="https://ajkumarnath.github.io/"><img src="https://img.shields.io/badge/Explore%20My-Portfolio-202020?style=for-the-badge&logo=githubpages&logoColor=white" alt="Explore my portfolio"></a>
+<a href="https://github.com/ajkumarnath/Nothing-Guard/releases/download/v3.4.42/NothingGuard-v3.4.42-Community-PreRelease.apk"><img src="https://img.shields.io/badge/Download-Nothing%20Guard%203.4.42-00A86B?style=for-the-badge&logo=android&logoColor=white" alt="Download Nothing Guard"></a>
 </p>
 </div>
+
 I connect business needs with technology to build practical solutions, simplify workflows and make information more useful.
 
 My interests span data management, reporting, process automation and Android application development.
+
+---
+
+## 🛡️ Nothing Guard: Community Testing
+
+<p align="center">
+  <a href="https://github.com/ajkumarnath/Nothing-Guard/releases/download/v3.4.42/NothingGuard-v3.4.42-Community-PreRelease.apk"><img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20APK-Community%20Testing-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="Download Nothing Guard APK"></a>
+  <a href="https://ajkumarnath.github.io/case-studies/nothing-guard.html"><img src="https://img.shields.io/badge/EXPLORE-Product%20Case%20Study-30363D?style=for-the-badge&logo=githubpages&logoColor=white" alt="Nothing Guard case study"></a>
+</p>
+
+Before installing, please read the [Privacy Policy](https://ajkumarnath.github.io/privacy-policy.html) and [Permission Disclosures](https://github.com/ajkumarnath/Nothing-Guard/blob/main/PERMISSION_DISCLOSURES.md). The current release has a Notification Listener behaviour that may inspect notification content, potentially including RCS notifications, when the related access and remote-control feature are enabled.
+
+**Release:** 3.4.42 · **Version code:** 83 · **Channel:** Community Testing Pre-release
 
 ---
 
@@ -46,25 +59,16 @@ My interests span data management, reporting, process automation and Android app
   </a>
 </p>
 
-<div align="center">
-
 ### 🛡️ Nothing Guard
 **Intelligent Anti-Theft & Device Protection**
 
 An independently developed Android device-protection application. Version 3.4.42 is available as a Community Testing pre-release.
 
-</div>
-
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Release-Community%20Testing-orange?style=flat-square" />
   <img src="https://img.shields.io/badge/Android-Application-3DDC84?style=flat-square&logo=android&logoColor=white" />
   <img src="https://img.shields.io/badge/Version-3.4.42-202020?style=flat-square" />
   <img src="https://img.shields.io/badge/Version_Code-83-555555?style=flat-square" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/ajkumarnath/Nothing-Guard/releases/download/v3.4.42/NothingGuard-v3.4.42-Community-PreRelease.apk"><img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20APK-Community%20Testing-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="Download Nothing Guard APK"></a>
-  <a href="https://github.com/ajkumarnath/Nothing-Guard/releases/tag/v3.4.42"><img src="https://img.shields.io/badge/VIEW-Release%20Notes-30363D?style=for-the-badge&logo=github&logoColor=white" alt="View release notes"></a>
 </p>
 
 **Project highlights**
@@ -74,7 +78,7 @@ An independently developed Android device-protection application. Version 3.4.42
 - **Charging Guard:** Protection settings associated with charging disconnection.
 - **Intruder Selfie:** User-configurable intruder-capture settings.
 - **Safe Zone:** Location-aware protection preferences.
-- **Remote SMS Control:** Trusted-number control using ordinary SMS. RCS and internet-based messaging are not supported by the currently documented implementation.
+- **Remote command awareness:** Review the privacy and permission documents for the current Notification Listener processing details.
 
 **Selected application screens**
 
@@ -89,7 +93,11 @@ An independently developed Android device-protection application. Version 3.4.42
   &nbsp; | &nbsp;
   <a href="https://github.com/ajkumarnath/Nothing-Guard/releases/download/v3.4.42/NothingGuard-v3.4.42-Community-PreRelease.apk"><strong>Download APK</strong></a>
   &nbsp; | &nbsp;
-  <a href="https://github.com/ajkumarnath/Nothing-Guard/blob/main/DISCLAIMER.md">Read the Disclaimer</a>
+  <a href="https://ajkumarnath.github.io/case-studies/nothing-guard.html">Explore Case Study</a>
+  &nbsp; | &nbsp;
+  <a href="https://ajkumarnath.github.io/privacy-policy.html">Privacy Policy</a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/ajkumarnath/Nothing-Guard/blob/main/PERMISSION_DISCLOSURES.md">Permission Disclosures</a>
 </p>
 
 <sub>Version 3.4.42 is a Community Testing pre-release, not a production release. Application source code, project archives, signing materials, credentials and security-sensitive implementation details remain private.</sub>
