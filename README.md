@@ -1,5 +1,6 @@
-<p align="center">
 👋 Hi, I'm Ajit Nath
+
+<p align="center">
 
 DATA MANAGEMENT | ANALYTICS | AUTOMATION | APPLICATION DEVELOPMENT
 
