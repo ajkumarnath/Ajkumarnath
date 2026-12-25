@@ -44,12 +44,12 @@ My interests span data management, reporting, process automation and Android app
     <img src="https://raw.githubusercontent.com/ajkumarnath/Nothing-Guard/main/assets/branding/nothing-guard-banner.png" alt="Nothing Guard | Intelligent Anti-Theft & Device Protection" width="100%">
   </a>
 </p>
-<div align="center">
+
 ### 🛡️ Nothing Guard
 **Intelligent Anti-Theft & Device Protection**
 
 An independently developed Android device-protection application. Version 3.4.42 is available as a Community Testing pre-release.
-</div>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Release-Community%20Testing-orange?style=flat-square" />
   <img src="https://img.shields.io/badge/Android-Application-3DDC84?style=flat-square&logo=android&logoColor=white" />
