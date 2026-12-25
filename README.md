@@ -1,3 +1,4 @@
+<p align="center">
 👋 Hi, I'm Ajit Nath
 
 <p align="center">
@@ -8,7 +9,7 @@ DATA MANAGEMENT | ANALYTICS | AUTOMATION | APPLICATION DEVELOPMENT
   <a href="https://ajkumarnath.github.io/"><img src="https://img.shields.io/badge/Explore%20My-Portfolio-202020?style=for-the-badge&logo=githubpages&logoColor=white" alt="Explore my portfolio"></a>
   <a href="https://github.com/ajkumarnath/Nothing-Guard/releases/download/v3.4.42/NothingGuard-v3.4.42-Community-PreRelease.apk"><img src="https://img.shields.io/badge/Download-Nothing%20Guard%203.4.42-00A86B?style=for-the-badge&logo=android&logoColor=white" alt="Download Nothing Guard"></a>
 </p>
-
+</div>
 I connect business needs with technology to build practical solutions, simplify workflows and make information more useful.
 
 My interests span data management, reporting, process automation and Android application development.
